@@ -1,0 +1,9 @@
+{
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/ahdii110/mitivi-releases/main/apk/MiTivi-1.0.4.apk",
+  "sha256": "832a56f737d5c14789630d7886bf29d813a20fb2b6ea6527ad74da2ae1208584",
+  "size": 3214841,
+  "notes": "- Series details now scroll in landscape (seasons and episodes reachable)\n- Drag the progress bar to seek in movies, episodes and catch-up\n- Android TV: movies and shows no longer show a black picture\n- Android TV: long-press menus no longer close by themselves\n- New: automatic updates from inside the app",
+  "date": "2026-12-15"
+}
